@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="bookapp.MainBookController"
+      spacing="10">
+
+    <padding>
+        <Insets top="10.0" right="10.0" bottom="10.0" left="10.0"/>
+    </padding>
+
+    <TextField fx:id="titleField" promptText="Title"/>
+
+    <TextField fx:id="authorField" promptText="Author"/>
+
+    <HBox spacing="10">
+        <Button text="Add" onAction="#addBook"/>
+        <Button text="Update" onAction="#updateBook"/>
+        <Button text="Delete" onAction="#deleteBook"/>
+        <Button text="Clear" onAction="#clearFields"/>
+    </HBox>
+
+    <ListView fx:id="listView" VBox.vgrow="ALWAYS"/>
+</VBox>
