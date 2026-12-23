@@ -16,9 +16,9 @@ public class MainBookApp extends Application{
     public void start(Stage primaryStage) throws Exception{
         MainBookApp.stage = stage;
         FXMLLoader fxmlLoader = new FXMLLoader(MainBookApp.class.getResource("SignIN.fxml"));
-        primaryStage.setTitle("JavaFX JSON demo");
+        primaryStage.setTitle("My Book System");
         Scene scene = new Scene(fxmlLoader.load(), 817, 475);
-        primaryStage.getScene(scene);
+        primaryStage.getScene();
         primaryStage.show();
     }
     public static void main(String[] args) {
