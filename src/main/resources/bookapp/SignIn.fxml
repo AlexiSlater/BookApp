@@ -1,67 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.scene.control.Button?>
-<?import javafx.scene.control.Label?>
-<?import javafx.scene.control.PasswordField?>
-<?import javafx.scene.control.TextField?>
-<?import javafx.scene.effect.ColorAdjust?>
-<?import javafx.scene.effect.DropShadow?>
-<?import javafx.scene.image.Image?>
-<?import javafx.scene.image.ImageView?>
-<?import javafx.scene.layout.AnchorPane?>
-<?import javafx.scene.layout.BorderPane?>
-<?import javafx.scene.paint.Color?>
-<?import javafx.scene.text.Font?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
 
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="434.0" prefWidth="813.0" xmlns="http://javafx.com/javafx/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="bookapp.SignInController">
-    <left>
-        <AnchorPane prefHeight="493.0" prefWidth="825.0" BorderPane.alignment="CENTER">
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="435.0" prefWidth="650.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bookapp.SignInController">
+   <bottom>
+        <AnchorPane prefHeight="443.0" prefWidth="741.0" BorderPane.alignment="CENTER">
             <children>
-                <Label layoutX="136.0" layoutY="96.0" prefHeight="57.0" prefWidth="156.0" text="BookSystem" textFill="#ff4e00">
+                <ImageView fitHeight="435.0" fitWidth="795.0" layoutX="-5.0" layoutY="35.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@bookappbackground1.jpg" />
+                    </image>
+                </ImageView>
+                <Label layoutX="245.0" layoutY="66.0" prefHeight="60.0" prefWidth="426.0" text="Your Book Library" textAlignment="CENTER" textFill="WHITE">
                     <font>
-                        <Font name="Pardell" size="39.0" />
+                        <Font name="Cambria Bold Italic" size="48.0" />
                     </font>
                 </Label>
-                <Label layoutX="151.0" layoutY="125.0" prefHeight="37.0" prefWidth="155.0" text="Reading is good for me!" />
-                <TextField fx:id="emailField" layoutX="116.0" layoutY="229.0" prefHeight="32.0" prefWidth="172.0" promptText="Email address">
+                <Label layoutX="378.0" layoutY="113.0" prefHeight="38.0" prefWidth="194.0" text="Reading is good for me!" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="15.0" />
+               </font></Label>
+                <TextField fx:id="emailField" layoutX="367.0" layoutY="219.0" prefHeight="32.0" prefWidth="172.0" promptText="Email">
                     <effect>
                         <ColorAdjust>
                             <input>
                                 <DropShadow height="10.0" radius="4.5" width="10.0">
                                     <color>
-                                        <Color red="0.9649122953414917" green="0.5762670636177063" blue="0.10125622898340225" />
+                                        <Color red="0.9607843160629272" green="0.10588235408067703" blue="0.2705882489681244" />
                                     </color>
                                 </DropShadow>
                             </input>
                         </ColorAdjust>
                     </effect>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
                 </TextField>
-                <PasswordField fx:id="passwordField" layoutX="114.0" layoutY="282.0" prefHeight="31.0" prefWidth="175.0" promptText="Password">
+                <PasswordField fx:id="passwordField" layoutX="365.0" layoutY="272.0" prefHeight="31.0" prefWidth="175.0" promptText="Password">
                     <effect>
-                        <DropShadow blurType="TWO_PASS_BOX" height="15.0" radius="8.25" width="20.0">
+                        <DropShadow blurType="TWO_PASS_BOX" height="18.75" radius="9.1875" width="20.0">
                             <color>
-                                <Color red="0.9210526347160339" green="0.5539107918739319" blue="0.10518193989992142" />
+                                <Color red="0.9607843160629272" green="0.10588235408067703" blue="0.2705882489681244" />
                             </color>
                         </DropShadow>
                     </effect>
                 </PasswordField>
-                <Button layoutX="175.0" layoutY="342.0" mnemonicParsing="false" onAction="#signIn" text="Sign in" textAlignment="CENTER" />
-                <Label layoutX="142.0" layoutY="384.0" prefHeight="16.0" prefWidth="90.0" text="Don't have an account?">
+                <Button layoutX="422.0" layoutY="319.0" mnemonicParsing="false" onAction="#signIn" text="Sign in" textAlignment="CENTER">
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor></Button>
+                <Label layoutX="347.0" layoutY="368.0" prefHeight="16.0" prefWidth="90.0" text="Don't have an account?" textFill="WHITE">
                     <font>
                         <Font size="8.0" />
                     </font>
                 </Label>
-                <Label layoutX="141.0" layoutY="163.0" prefHeight="52.0" prefWidth="150.0" text="Welcome Back!">
-                    <font>
-                        <Font name="Helvetica" size="20.0" />
-                    </font>
-                </Label>
-                <Label accessibleRole="BUTTON" layoutX="227.0" layoutY="384.0" onMouseClicked="#NewSignup" text="Sign up" textFill="#e06209" underline="true">
+                <Label accessibleRole="BUTTON" layoutX="496.0" layoutY="360.0" onMouseClicked="#NewSignup" text="Sign up" textFill="WHITE" underline="true">
                     <font>
                         <Font size="10.0" />
                     </font>
                 </Label>
             </children>
         </AnchorPane>
-    </left>
+   </bottom>
 </BorderPane>

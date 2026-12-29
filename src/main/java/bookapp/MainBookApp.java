@@ -17,7 +17,7 @@ public class MainBookApp extends Application{
         MainBookApp.stage = primaryStage;
         FXMLLoader fxmlLoader = new FXMLLoader(MainBookApp.class.getResource("SignIn.fxml"));
         primaryStage.setTitle("My Book System");
-        Scene scene = new Scene(fxmlLoader.load(), 817, 475);
+        Scene scene = new Scene(fxmlLoader.load(), 650, 435);
         primaryStage.setScene(scene);
         primaryStage.show();
     }
@@ -28,7 +28,7 @@ public class MainBookApp extends Application{
     public static void changeScene(String fxml) {
         try {
             FXMLLoader fxmlLoader = new FXMLLoader(MainBookApp.class.getResource(fxml + ".fxml"));
-            Scene scene = new Scene(fxmlLoader.<Parent>load(), 817, 475);
+            Scene scene = new Scene(fxmlLoader.<Parent>load(), 650, 435);
             stage.setScene(scene);
         }
         catch (IOException ex) {
