@@ -6,16 +6,13 @@ public class Books {
     private String author;
 
     public Books(String title, String author) {
-
-    }
-
-    public void books(){
-    }
-
-    public void Person(String name, String email){
         this.title = title;
         this.author = author;
     }
+
+    public void book(){
+    }
+
 
     public String getTitle(){
         return title;
