@@ -36,7 +36,7 @@
                         </ColorAdjust>
                     </effect>
                 </TextField>
-                <TextField fx:id="emailField" layoutX="116.0" layoutY="245.0" prefHeight="32.0" prefWidth="172.0" promptText="📩  Enter Email address">
+                <TextField fx:id="emailField" layoutX="116.0" layoutY="245.0" prefHeight="32.0" prefWidth="172.0" promptText="Enter Email address">
                     <effect>
                         <ColorAdjust>
                             <input>

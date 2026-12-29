@@ -14,6 +14,7 @@ public class MainBookApp extends Application{
     private static Stage stage;
     @Override
     public void start(Stage primaryStage) throws Exception{
+        MainBookApp.stage = primaryStage;
         FXMLLoader fxmlLoader = new FXMLLoader(MainBookApp.class.getResource("SignIn.fxml"));
         primaryStage.setTitle("My Book System");
         Scene scene = new Scene(fxmlLoader.load(), 817, 475);
