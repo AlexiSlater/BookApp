@@ -51,7 +51,7 @@ public class SignInController {
 
         if (userFound) {
             System.out.println("Login Successful!");
-            changeScene("Dashboard");
+            changeScene("Main");
         } else {
             System.out.println("Invalid Email or Password!");
         }
@@ -59,7 +59,7 @@ public class SignInController {
 
     @FXML
     public void NewSignup() {
-        changeScene("SignUP");
+        changeScene("SignUp");
 
     }
 }

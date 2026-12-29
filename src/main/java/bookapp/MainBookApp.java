@@ -14,11 +14,10 @@ public class MainBookApp extends Application{
     private static Stage stage;
     @Override
     public void start(Stage primaryStage) throws Exception{
-        MainBookApp.stage = stage;
-        FXMLLoader fxmlLoader = new FXMLLoader(MainBookApp.class.getResource("SignIN.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(MainBookApp.class.getResource("SignIn.fxml"));
         primaryStage.setTitle("My Book System");
         Scene scene = new Scene(fxmlLoader.load(), 817, 475);
-        primaryStage.getScene();
+        primaryStage.setScene(scene);
         primaryStage.show();
     }
     public static void main(String[] args) {
