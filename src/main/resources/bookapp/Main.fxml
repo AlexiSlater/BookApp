@@ -1,30 +1,91 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.geometry.Insets?>
+<?import javafx.scene.*?>
 <?import javafx.scene.control.*?>
-<?import javafx.scene.layout.HBox?>
-<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
 
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="435.0" prefWidth="650.0" style="-fx-background-color: lightblue;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bookapp.MainBookController">
+   <center>
+        <AnchorPane prefHeight="435.0" prefWidth="650.0" BorderPane.alignment="CENTER">
+            <children>
+                <Label alignment="CENTER" layoutX="28.0" layoutY="21.0" prefHeight="60.0" prefWidth="190.0" text="Library" textAlignment="CENTER" textFill="WHITE">
+                    <font>
+                        <Font name="Cambria Bold Italic" size="48.0" />
+                    </font>
+                </Label>
+                <TextField fx:id="titleField" layoutX="28.0" layoutY="95.0" prefHeight="32.0" prefWidth="172.0" promptText="Title">
+                    <effect>
+                        <ColorAdjust>
+                            <input>
+                                <DropShadow height="10.0" radius="4.5" width="10.0">
+                                    <color>
+                                        <Color red="0.9607843160629272" green="0.10588235408067703" blue="0.2705882489681244" />
+                                    </color>
+                                </DropShadow>
+                            </input>
+                        </ColorAdjust>
+                    </effect>
+                    <cursor>
+                        <Cursor fx:constant="HAND" />
+                    </cursor>
+                </TextField>
+                <TextField fx:id="authorField" layoutX="28.0" layoutY="133.0" prefHeight="31.0" prefWidth="171.0" promptText="Author">
+                    <effect>
+                        <DropShadow blurType="TWO_PASS_BOX" height="18.75" radius="9.1875" width="20.0">
+                            <color>
+                                <Color red="0.9607843160629272" green="0.10588235408067703" blue="0.2705882489681244" />
+                            </color>
+                        </DropShadow>
+                    </effect>
+                </TextField>
+                <TextField fx:id="isbnField" layoutX="28.0" layoutY="171.0" prefHeight="31.0" prefWidth="171.0" promptText="ISBN">
+                    <effect>
+                        <DropShadow blurType="TWO_PASS_BOX" height="18.75" radius="9.1875" width="20.0">
+                            <color>
+                                <Color red="0.9607843160629272" green="0.10588235408067703" blue="0.2705882489681244" />
+                            </color>
+                        </DropShadow>
+                    </effect>
+                </TextField>
+                <TextField fx:id="searchField" layoutX="270.0" layoutY="41.0" prefHeight="31.0" prefWidth="171.0" promptText="Search by title, author or ISBN...">
+                    <effect>
+                        <DropShadow blurType="TWO_PASS_BOX" height="18.75" radius="9.1875" width="20.0">
+                            <color>
+                                <Color red="0.9607843160629272" green="0.10588235408067703" blue="0.2705882489681244" />
+                            </color>
+                        </DropShadow>
+                    </effect>
+                </TextField>
 
-<VBox xmlns="http://javafx.com/javafx"
-      xmlns:fx="http://javafx.com/fxml"
-      fx:controller="bookapp.MainBookController"
-      spacing="10">
-
-    <padding>
-        <Insets top="10.0" right="10.0" bottom="10.0" left="10.0"/>
-    </padding>
-
-    <TextField fx:id="titleField" promptText="Title"/>
-
-    <TextField fx:id="authorField" promptText="Author"/>
-
-    <HBox spacing="10">
-        <Button text="Add" onAction="#addBook"/>
-        <Button text="Update" onAction="#updateBook"/>
-        <Button text="Delete" onAction="#deleteBook"/>
-        <Button text="Clear" onAction="#clearFields"/>
-    </HBox>
-
-    <ListView fx:id="listView" VBox.vgrow="ALWAYS"/>
-</VBox>
+                <Button alignment="CENTER" layoutX="36.0" layoutY="218.0" mnemonicParsing="false" onAction="#addBook" text="Add Book" textAlignment="CENTER">
+                    <cursor>
+                        <Cursor fx:constant="HAND" />
+                    </cursor></Button>
+                <Button alignment="CENTER" layoutX="362.0" layoutY="394.0" mnemonicParsing="false" onAction="#updateBook" text="Update Book" textAlignment="CENTER">
+                    <cursor>
+                        <Cursor fx:constant="HAND" />
+                    </cursor></Button>
+                <Button alignment="CENTER" layoutX="513.0" layoutY="394.0" mnemonicParsing="false" onAction="#deleteBook" text="Delete Book" textAlignment="CENTER">
+                    <cursor>
+                        <Cursor fx:constant="HAND" />
+                    </cursor></Button>
+                <Button alignment="CENTER" layoutX="137.0" layoutY="218.0" mnemonicParsing="false" onAction="#clearFields" text="Clear" textAlignment="CENTER">
+                    <cursor>
+                        <Cursor fx:constant="HAND" />
+                    </cursor></Button>
+                <Button alignment="CENTER" layoutX="461.0" layoutY="44.0" mnemonicParsing="false" onAction="#searchBook" text="Search" textAlignment="CENTER">
+                    <cursor>
+                        <Cursor fx:constant="HAND" />
+                    </cursor></Button>
+                <Button alignment="CENTER" layoutX="523.0" layoutY="44.0" mnemonicParsing="false" onAction="#clearSearchField" text="Clear Search" textAlignment="CENTER">
+                    <cursor>
+                        <Cursor fx:constant="HAND" />
+                    </cursor></Button>
+                <ListView fx:id="listView" layoutX="270.0" layoutY="75.0" prefHeight="312.0" prefWidth="356.0" VBox.vgrow="ALWAYS" />
+            </children>
+        </AnchorPane>
+   </center>
+</BorderPane>

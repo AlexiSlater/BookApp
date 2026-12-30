@@ -4,10 +4,12 @@ package bookapp;
 public class Books {
     private String title;
     private String author;
+    private String ISBN;
 
-    public Books(String title, String author) {
+    public Books(String title, String author, String ISBN) {
         this.title = title;
         this.author = author;
+        this.ISBN = ISBN;
     }
 
     public void book(){
@@ -30,9 +32,17 @@ public class Books {
         this.author = author;
     }
 
+    public String getISBN(){
+        return ISBN;
+    }
+
+    public void setISBN(String ISBN){
+        this.ISBN = ISBN;
+    }
+
     @Override
     public String toString(){
-        return title + " (" + author + ")";
+        return title + " - " + author + "(" + ISBN + ")";
     }
 }
 

@@ -18,6 +18,8 @@ import java.util.List;
 public class MainBookController {
     @FXML private TextField titleField;
     @FXML private TextField authorField;
+    @FXML private TextField isbnField;
+    @FXML private TextField searchField;
     @FXML private ListView<Books> listView;
 
     private final ObservableList<Books> book = FXCollections.observableArrayList();
@@ -33,6 +35,7 @@ public class MainBookController {
             if (newSel != null){
                 titleField.setText(newSel.getTitle());
                 authorField.setText(newSel.getAuthor());
+                isbnField.setText(newSel.getISBN());
             }
         });
     }
@@ -41,13 +44,14 @@ public class MainBookController {
     public void addBook(){
         String title = titleField.getText().trim();
         String author = authorField.getText().trim();
+        String ISBN = isbnField.getText().trim();
         //adding in an alert if the name or email field is empty
-        if (title.isEmpty() || author.isEmpty()){
+        if (title.isEmpty() || author.isEmpty() || ISBN.isEmpty()){
             showAlert("Title and author are required.");
             return;
         }
 
-        Books b = new Books(title, author);
+        Books b = new Books(title, author, ISBN);
         book.add(b);
         saveData();
         clearFields();
@@ -63,14 +67,16 @@ public class MainBookController {
 
         String title = titleField.getText().trim();
         String author = authorField.getText().trim();
+        String ISBN = isbnField.getText().trim();
 
-        if (title.isEmpty() || author.isEmpty()){
-            showAlert("Title and author are required.");
+        if (title.isEmpty() || author.isEmpty() || ISBN.isEmpty()){
+            showAlert("Title, author and ISBN are required.");
             return;
         }
 
         selected.setTitle(title);
         selected.setAuthor(author);
+        selected.setISBN(ISBN);
         listView.refresh();
         saveData();
     }
@@ -93,8 +99,30 @@ public class MainBookController {
     public void clearFields() {
         titleField.clear();
         authorField.clear();
+        isbnField.clear();
         listView.getSelectionModel().clearSelection();
     }
+
+    //SEARCH BOOK
+    @FXML
+    private void searchBook() {
+        String searchText = searchField.getText().trim();
+        List<Books> list = new ArrayList<>();
+        for (Books b : book){
+            if (b.getTitle().toLowerCase().contains(searchText) || b.getAuthor().toLowerCase().contains(searchText) || b.getISBN().toLowerCase().contains(searchText)){
+                list.add(b);
+            }
+            listView.getItems().setAll(list);
+        }
+    }
+
+    //CLEAR SEARCH FEATURE
+    @FXML
+    private void clearSearchField() {
+        searchField.clear();
+        listView.getItems().setAll(book);
+    }
+    @FXML
     // JSON SAVE
     private void saveData() {
         try (FileWriter writer = new FileWriter(dataFile)) {
