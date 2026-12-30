@@ -9,23 +9,23 @@
 
 <BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="435.0" prefWidth="650.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="bookapp.SignUpController">
     <left>
-        <AnchorPane prefHeight="443.0" prefWidth="741.0" BorderPane.alignment="CENTER">
+        <AnchorPane prefHeight="435.0" prefWidth="650.0" BorderPane.alignment="CENTER">
             <children>
-                <ImageView fitHeight="458.0" fitWidth="1227.0" layoutX="-5.0" layoutY="12.0" pickOnBounds="true" preserveRatio="true">
+                <ImageView fitHeight="462.0" fitWidth="839.0" layoutX="-40.0" layoutY="6.0" pickOnBounds="true" preserveRatio="true">
                     <image>
                         <Image url="@bookappbackground1.jpg" />
                     </image>
                 </ImageView>
-                <Label layoutX="245.0" layoutY="66.0" prefHeight="60.0" prefWidth="426.0" text="Your Book Library" textFill="WHITE">
+                <Label alignment="CENTER" layoutX="245.0" layoutY="66.0" prefHeight="60.0" prefWidth="426.0" text="Your Book Library" textFill="WHITE">
                     <font>
                         <Font name="Cambria Bold Italic" size="48.0" />
                     </font>
                 </Label>
-                <Label layoutX="378.0" layoutY="113.0" prefHeight="38.0" prefWidth="194.0" text="Reading is good for me!" textFill="WHITE">
+                <Label alignment="CENTER" layoutX="378.0" layoutY="113.0" prefHeight="38.0" prefWidth="194.0" text="Reading is good for me!" textFill="WHITE">
                     <font>
                         <Font name="System Bold" size="15.0" />
                     </font></Label>
-                <TextField fx:id="nameField" layoutX="318.0" layoutY="195.0" prefHeight="32.0" prefWidth="172.0" promptText="Enter Full Name">
+                <TextField fx:id="nameField" layoutX="367.0" layoutY="169.0" prefHeight="32.0" prefWidth="172.0" promptText="Enter Full Name">
                     <effect>
                         <ColorAdjust>
                             <input>
@@ -38,24 +38,24 @@
                         </ColorAdjust>
                     </effect>
                 </TextField>
-                <TextField fx:id="emailField" layoutX="318.0" layoutY="248.0" prefHeight="32.0" prefWidth="172.0" promptText="Enter Email address">
+                <TextField fx:id="emailField" layoutX="367.0" layoutY="219.0" prefHeight="32.0" prefWidth="172.0" promptText="Email">
                     <effect>
                         <ColorAdjust>
                             <input>
                                 <DropShadow height="10.0" radius="4.5" width="10.0">
                                     <color>
-                                        <Color red="0.9649122953414917" green="0.5762670636177063" blue="0.10125622898340225" />
+                                        <Color red="0.9607843160629272" green="0.10588235408067703" blue="0.2705882489681244" />
                                     </color>
                                 </DropShadow>
                             </input>
                         </ColorAdjust>
                     </effect>
                 </TextField>
-                <PasswordField fx:id="passwordField" layoutX="316.0" layoutY="291.0" prefHeight="31.0" prefWidth="175.0" promptText="Password">
+                <PasswordField fx:id="passwordField" layoutX="365.0" layoutY="272.0" prefHeight="31.0" prefWidth="175.0" promptText="Password">
                     <effect>
-                        <DropShadow blurType="TWO_PASS_BOX" height="15.0" radius="8.25" width="20.0">
+                        <DropShadow blurType="TWO_PASS_BOX" height="18.75" radius="9.1875" width="20.0">
                             <color>
-                                <Color red="0.9210526347160339" green="0.5539107918739319" blue="0.10518193989992142" />
+                                <Color red="0.9607843160629272" green="0.10588235408067703" blue="0.2705882489681244" />
                             </color>
                         </DropShadow>
                     </effect>
